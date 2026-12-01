@@ -39,6 +39,6 @@ for student in student1, student2, student3:
 
 
 print("===========================================")
-print("Question")
-print("1. We use a constructor (__init__()) to initialize an object when it is created. It assigns initial values to the object's attributes, such as name, age, and student_id.")
-print("2.Instance methods are functions defined inside a class that perform actions using an object's data. They use self to access and work with the attributes of a specific object.")
+print("\nQuestion")
+print("\n1. We use a constructor (__init__()) to initialize an object when it is created. It assigns initial values to the object's attributes, such as name, age, and student_id.")
+print("\n2.Instance methods are functions defined inside a class that perform actions using an object's data. They use self to access and work with the attributes of a specific object.")
